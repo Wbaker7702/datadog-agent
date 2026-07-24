@@ -1,10 +1,10 @@
 module github.com/DataDog/datadog-agent/pkg/util/system/socket
 
-go 1.24.0
+go 1.25.0
 
 require github.com/Microsoft/go-winio v0.6.2
 
-require golang.org/x/sys v0.37.0 // indirect
+require golang.org/x/sys v0.45.0 // indirect
 
 // This section was automatically added by 'dda inv modules.add-all-replace' command, do not edit manually
 
